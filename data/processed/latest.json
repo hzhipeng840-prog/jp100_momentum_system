@@ -1,8 +1,8 @@
 {
-  "run_id": "20261201T210049463824",
-  "trade_date": "2026-12-01",
-  "generated_at": "2026-12-01T21:00:49+09:00",
-  "run_dir": "snapshots/2026-12-01/20261201T210049463824",
+  "run_id": "20261202T202717341814",
+  "trade_date": "2026-12-02",
+  "generated_at": "2026-12-02T20:27:17+09:00",
+  "run_dir": "snapshots/2026-12-02/20261202T202717341814",
   "run_dir_base": "data",
   "files": [
     "backtest_summary.csv",
