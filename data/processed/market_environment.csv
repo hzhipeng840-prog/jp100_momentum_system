@@ -1,2 +1,2 @@
 ﻿trade_date,benchmark_ticker,market_regime,risk_points,recommended_action,benchmark_return_20d,benchmark_above_ma20,benchmark_above_ma60,benchmark_volatility_20d,breadth_positive_20d,breadth_above_ma60,average_pick_volatility,average_pick_correlation,industry_concentration,liquidity_universe_count,daily_pick_count
-2026-12-16,^TOPX,中立,2,銘柄数と投入比率を抑え、流動性と分散を優先してください。,,,,,0.4483333333333333,0.35833333333333334,0.3236751017331543,0.21273962709374375,0.2,600,5
+2026-12-17,^TOPX,中立,2,銘柄数と投入比率を抑え、流動性と分散を優先してください。,,,,,0.49666666666666665,0.3883333333333333,0.5344006376663404,0.20564437068457564,0.2,600,5
